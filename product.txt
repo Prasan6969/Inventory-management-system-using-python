@@ -1,0 +1,7 @@
+productID,name,brand,quantity,price,creation
+1,Loafer Light,GoldStar,91,1000,domestic
+2,Inigo 732,Caliber,377,2800,domestic
+3,Lite Racer,Adidas,36,7000,international
+4,Sneaker,Nike,5100,4000,international
+5,converse,converse,72,2000,domestic
+6,Jordan,Nike,50,6969,international
